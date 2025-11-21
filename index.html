@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gearheads of NE - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        h2 {
+            color: #1a1a1a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #333;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .contact-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #007AFF;
+        }
+        
+        .contact-box a {
+            color: #007AFF;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #fafafa;
+            border-radius: 6px;
+        }
+        
+        .faq-item h3 {
+            margin-top: 0;
+            color: #007AFF;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏁 Gearheads of NE</h1>
+        <p class="subtitle">Support & Help Center</p>
+        
+        <h2>Need Help?</h2>
+        <p>We're here to help! If you have questions, feedback, or need assistance with the app, please reach out to us.</p>
+        
+        <div class="contact-box">
+            <h3>Contact Support</h3>
+            <p><strong>Email:</strong> <a href="mailto:support@gearheadsgone.com">support@gearheadsgone.com</a></p>
+            <p><strong>GitHub Issues:</strong> <a href="https://github.com/LennyE46/GoneApp/issues" target="_blank">Report a bug or request a feature</a></p>
+        </div>
+        
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <h3>How do I RSVP to an event?</h3>
+            <p>Tap on any event card to view the full event details. At the bottom of the event details page, you'll see RSVP options: Going, Maybe, or Not Going. Simply tap your choice!</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>How do I see events I'm attending?</h3>
+            <p>Use the "My Paddock" tab at the top of the events list. This shows all events where you've RSVP'd as Going or Maybe.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>How do I create an account?</h3>
+            <p>If you're not logged in, you'll see a Register option. Tap it and enter your email and password to create your account. You can also sign in with your existing account.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Why don't I see any events?</h3>
+            <p>Make sure you're connected to the internet. Events are loaded from our database in real-time. If you still don't see events, try pulling down to refresh the list.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>How do I update my profile?</h3>
+            <p>Tap the menu icon (three dots) in the top right corner, then select "Account Info" to view and update your profile information.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Are events sorted by date?</h3>
+            <p>Yes! Events are automatically sorted with upcoming events first (earliest to latest), followed by ended events at the bottom (also sorted chronologically).</p>
+        </div>
+        
+        <h2>App Features</h2>
+        <ul>
+            <li><strong>Browse Events:</strong> Discover track days, car shows, motorsport meetups, and racing events across New England</li>
+            <li><strong>RSVP System:</strong> Mark your attendance as Going, Maybe, or Not Going</li>
+            <li><strong>My Paddock:</strong> Quick access to all events you're planning to attend</li>
+            <li><strong>Event Details:</strong> View photos, dates, locations, costs, registration links, and attendance counts</li>
+            <li><strong>Real-Time Updates:</strong> Get instant updates when new events are added</li>
+            <li><strong>User Accounts:</strong> Create your profile and personalize your experience</li>
+        </ul>
+        
+        <h2>Privacy & Data</h2>
+        <p>Your privacy is important to us. Gearheads of NE uses Firebase Authentication and Firestore to securely manage your account and RSVPs. We only store information necessary for the app to function:</p>
+        <ul>
+            <li>Email address (for account authentication)</li>
+            <li>Display name/nickname (optional)</li>
+            <li>RSVP status for events</li>
+        </ul>
+        <p>We do not share your personal information with third parties. Your RSVP data is only visible to you and event organizers.</p>
+        
+        <h2>Reporting Issues</h2>
+        <p>Found a bug or have a feature request? We'd love to hear from you!</p>
+        <ul>
+            <li><strong>GitHub Issues:</strong> <a href="https://github.com/LennyE46/GoneApp/issues" target="_blank">Submit an issue on GitHub</a></li>
+            <li><strong>Email:</strong> <a href="mailto:support@gearheadsgone.com">support@gearheadsgone.com</a></li>
+        </ul>
+        <p>When reporting issues, please include:</p>
+        <ul>
+            <li>Device model and iOS version</li>
+            <li>App version (found in Account Info)</li>
+            <li>Steps to reproduce the issue</li>
+            <li>Screenshots if applicable</li>
+        </ul>
+        
+        <div class="footer">
+            <p><strong>Gearheads of NE</strong></p>
+            <p>Connecting New England's automotive community</p>
+            <p style="margin-top: 10px;"><em>Last updated: November 2025</em></p>
+        </div>
+    </div>
+</body>
+</html>
